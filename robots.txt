@@ -30,4 +30,16 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
 Sitemap: https://jawharahaflat.com/sitemap.xml
